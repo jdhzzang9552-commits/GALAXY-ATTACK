@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>GALAXY ATTACK - Retro Arcade</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="cabinet">
+  <header id="marquee">
+    <div class="marquee-title">GALAXY ATTACK</div>
+    <div class="marquee-sub">&#9733; 1 COIN 1 PLAY &#9733;</div>
+  </header>
+
+  <div id="screen-area">
+    <div id="bezel">
+      <div id="crt">
+        <canvas id="game" width="720" height="960" aria-label="GALAXY ATTACK game screen"></canvas>
+        <div class="crt-scan"></div>
+        <div class="crt-roll"></div>
+        <div class="crt-vignette"></div>
+        <div class="crt-flicker"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="touch-controls" aria-hidden="true">
+    <div class="dpad">
+      <button id="t-left" class="tbtn" tabindex="-1">&#9664;</button>
+      <button id="t-right" class="tbtn" tabindex="-1">&#9654;</button>
+    </div>
+    <button id="t-fire" class="tbtn fire" tabindex="-1">FIRE</button>
+  </div>
+
+  <nav id="panel">
+    <button id="btn-sfx" class="pbtn" tabindex="-1">SFX ON</button>
+    <button id="btn-bgm" class="pbtn" tabindex="-1">BGM ON</button>
+    <button id="btn-pause" class="pbtn" tabindex="-1">PAUSE</button>
+    <button id="btn-restart" class="pbtn" tabindex="-1">RESTART</button>
+    <button id="btn-full" class="pbtn" tabindex="-1">FULL</button>
+  </nav>
+  <div id="help">&larr; &rarr; MOVE &middot; SPACE FIRE &middot; ESC PAUSE &middot; C COIN &middot; M BGM &middot; N SFX &middot; F FULLSCREEN</div>
+</div>
+
+<script src="js/font.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
